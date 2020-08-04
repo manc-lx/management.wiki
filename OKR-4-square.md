@@ -6,4 +6,4 @@
     * Upper Right: Status toward OKRs: If you set a confidence of 5 out of ten, has that moved up or down? Have a discussion about why.
     * Lower Right: Health Metrics: Pick two things you want to protect as you strive toward greatness. What can you not afford to eff-up? Key relationships with customers? Code stability? Team well-being? Now mark when things start to go sideways, and discuss it.
 
-![OKR 4-square](http://eleganthack.com/wp-content/uploads/2014/02/quadrants.png)
+![](http://eleganthack.com/wp-content/uploads/2014/02/quadrants.png)
